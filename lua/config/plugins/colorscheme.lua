@@ -1,8 +1,7 @@
 ---@module "lazy"
 ---@type LazySpec
 return {
-  -- "sageveil/nvim",
-  dir = "~/repos/sageveil.git/main/dist/ports/nvim",
+  "sageveil/nvim",
   name = "sageveil",
   lazy = false,
   priority = 1000,
