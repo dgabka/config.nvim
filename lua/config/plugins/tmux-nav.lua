@@ -2,6 +2,8 @@
 ---@type LazySpec
 return {
   "alexghergh/nvim-tmux-navigation",
+  -- Outside Rex, or in a tmux nested in it (rex-nav.lua handles plain Rex).
+  cond = vim.env.REX_BLOCK == nil or vim.env.TMUX ~= nil,
   opts = {
     disable_when_zoomed = true,
   },
